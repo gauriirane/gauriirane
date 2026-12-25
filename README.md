@@ -5,7 +5,7 @@ Credit Risk, SQL & Decision Analytics · Product & FinTech Builder
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gauri-rane-26a0632b6)
 [![Email](https://img.shields.io/badge/Email-gsrane4%40gmail.com-1E3A5F?style=flat&logo=gmail&logoColor=white)](mailto:gsrane4@gmail.com)
-[![Product Portfolio](https://img.shields.io/badge/Product_Portfolio-Notion-2166C4?style=flat&logo=notion&logoColor=white)](https://desert-ethernet-7e4.notion.site/Gauri-Rane-Product-FinTech-Portfolio-4416b1e6d98e8004b16cf9b46139e3e0?source=copy_link)
+[![Product Portfolio](https://img.shields.io/badge/Product_Portfolio-Notion-2166C4?style=flat&logo=notion&logoColor=white)](https://desert-ethernet-7e4.notion.site/Gauri-Rane-Product-FinTech-Portfolio-4416b1e6d98e8004b16cf9b46139e3e0)
 
 ---
 
@@ -53,4 +53,4 @@ Credit Risk, SQL & Decision Analytics · Product & FinTech Builder
 
 ---
 
-*Exploring product case studies, live prototypes (`VyaparRadar` — shortlisted for Groww interview, `BOSS-Campus`), and PRDs? Check out my [Notion Product Portfolio](https://desert-ethernet-7e4.notion.site/Gauri-Rane-Product-FinTech-Portfolio-4416b1e6d98e8004b16cf9b46139e3e0?source=copy_link).*
+*Exploring product case studies, live prototypes (`VyaparRadar` — shortlisted for Groww interview, `BOSS-Campus`), and PRDs? Check out my [Notion Product Portfolio](https://desert-ethernet-7e4.notion.site/Gauri-Rane-Product-FinTech-Portfolio-4416b1e6d98e8004b16cf9b46139e3e0).*
