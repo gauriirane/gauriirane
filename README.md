@@ -37,7 +37,7 @@ Credit Risk, SQL & Decision Analytics · Product & FinTech Builder
 
 ---
 
-### 3. [Alt-Credit Engine — UCO Bank PSB Hackathon *(National Track Winner, ₹3L)*](https://github.com/Sonil15/alt-credit-engine)
+### 3. [Alt-Credit Engine — UCO Bank PSB Hackathon *(National Track Winner, ₹3L)*](https://github.com/gauriirane/alt-credit-engine)
 *Privacy-Preserving Thin-File Credit Scoring & Vernacular Onboarding*
 
 - **Business Problem:** Expand credit access to thin-file Indian borrowers (MSMEs, vendors, farmers, students) without sacrificing regulatory auditability or fairness.
